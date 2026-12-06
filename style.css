@@ -73,3 +73,5 @@ h2 { margin: 0; font: 400 clamp(2rem, 4vw, 3.3rem)/1.1 Georgia, serif; }
   .disc { right: -24%; top: 30%; opacity: .55; }
   .panel { grid-template-columns: 1fr; }
 }
+
+.language button { color: var(--text); background: transparent; border: 1px solid var(--line); padding: .35rem .65rem; font: inherit; cursor: pointer; }

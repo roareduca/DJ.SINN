@@ -11,40 +11,40 @@
 <body>
 <header class="bar wrap">
 <a class="brand" href="#inicio">DJ<span>.</span>SINN</a>
-<nav aria-label="Navegação principal"><a href="#som">O som</a><a href="#eventos">Eventos</a><a href="#booking">Contratação</a></nav>
-<div class="language"><span aria-current="page">PT</span><a href="en.html" lang="en" hreflang="en">EN</a></div>
+<nav aria-label="Navegação principal"><a href="#som" data-text="0">O som</a><a href="#eventos" data-text="1">Eventos</a><a href="#booking" data-text="2">Contratação</a></nav>
+<div class="language"><button id="language" type="button" lang="en" aria-label="English">EN</button></div>
 </header>
 <main id="inicio" class="wrap">
 <section class="hero" aria-labelledby="title">
 <div class="disc" aria-hidden="true"></div>
 <div class="hero-copy">
-<p class="eyebrow">DJ de música eletrônica no Second Life</p>
+<p class="eyebrow" data-text="3">DJ de música eletrônica no Second Life</p>
 <h1 id="title">DJ<span>.</span>SINN</h1>
 <p class="tagline">The Sound of Temptation.</p>
-<a class="button" href="#booking">Contratar DJ.SINN <span aria-hidden="true">↗</span></a>
+<a class="button" href="#booking"><span data-extra="cta">Contratar DJ.SINN</span> <span aria-hidden="true">↗</span></a>
 </div>
 </section>
 <section class="panel" id="som">
-<h2>O som</h2>
-<div><p>Sets de música eletrônica para clubes, festas e eventos no Second Life.</p><ul class="genres"><li>Melodic Techno</li><li>Progressive House</li><li>Techno</li><li>Trance</li><li>EDM</li></ul></div>
+<h2 data-text="0">O som</h2>
+<div><p data-text="4">Sets de música eletrônica para clubes, festas e eventos no Second Life.</p><ul class="genres"><li>Melodic Techno</li><li>Progressive House</li><li>Techno</li><li>Trance</li><li>EDM</li></ul></div>
 </section>
 <section class="panel" id="eventos">
-<h2>Eventos</h2>
-<div><p>Clubes com divulgação de DJ.SINN</p>
+<h2 data-text="1">Eventos</h2>
+<div><p data-text="5">Clubes com divulgação de DJ.SINN</p>
 <ul class="venues">
 <li><a href="https://maps.secondlife.com/secondlife/Ombretta/184/163/38">HNIGMA Club <span aria-hidden="true">↗</span></a></li>
 <li><a href="https://maps.secondlife.com/secondlife/Winterfell%20Mountain/221/146/27">Zebra Beach Club <span aria-hidden="true">↗</span></a></li>
 <li><a href="https://maps.secondlife.com/secondlife/Hardwood/75/187/1752">Degraded Factory <span aria-hidden="true">↗</span></a></li>
 <li><a href="https://maps.secondlife.com/secondlife/Amenhotep/47/170/3760">Club Las Vegas <span aria-hidden="true">↗</span></a></li>
 </ul>
-<p class="caption">Próximas datas a confirmar.</p></div>
+<p class="caption" data-text="6">Próximas datas a confirmar.</p></div>
 </section>
 <section class="panel booking" id="booking">
-<h2>Contratação</h2>
-<div><p>Para reservar um set, envie uma mensagem privada para <strong>sin.goat</strong> no Second Life.</p><button class="button copy" hidden data-success="Copiado" data-failure="Copie sin.goat manualmente">Copiar contato</button><p class="caption" role="status"></p></div>
+<h2 data-text="2">Contratação</h2>
+<div><p><span data-extra="contact">Para reservar um set, envie uma mensagem privada para</span> <strong>sin.goat</strong> <span data-extra="location">no Second Life.</span></p><button class="button copy" hidden data-success="Copiado" data-failure="Copie sin.goat manualmente" data-text="7">Copiar contato</button><p class="caption" role="status"></p></div>
 </section>
 </main>
 <footer class="wrap footer">DJ.SINN <span>Everybody Sins. Everybody Dances.</span></footer>
-<script src="site.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
